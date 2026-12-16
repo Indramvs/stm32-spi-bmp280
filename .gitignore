@@ -1,0 +1,9 @@
+# STM32CubeIDE build output and project files are not part of this repo
+Debug/
+Release/
+.settings/
+*.launch
+*.o
+*.elf
+*.map
+*.list
